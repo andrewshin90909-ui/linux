@@ -1,7 +1,7 @@
 ---
 services:
   webtop:
-    image: lscr.io/linuxserver/webtop:debian-mate
+    image: lscr.io/linuxserver/webtop:ubuntu-kde
     container_name: webtop
     environment:
       - PUID=1000
